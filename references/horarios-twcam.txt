@@ -1,0 +1,427 @@
+  Máster Universitario en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles
+                                          Calendario curso 2026-2027
+                                  Primer cuatrimestre (Aula 2.1.5, ETSE-UV)
+
+   Mes       Semana   Fecha         Día                               Asignatura                         Tipo   Horario
+                      14/09/26   Lunes      Administración de Recursos y Automatización de Operaciones    X     15:00-17:15
+                      14/09/26   Lunes      Centros de Datos y Virtualización                             X     17:45-20:00
+
+
+              1       15/09/26
+                      15/09/26
+                                 Martes
+                                 Martes
+                                            Programación del Lado del Cliente y Visualización
+                                            Programación del Lado del Servidor
+                                                                                                          X
+                                                                                                          X
+                                                                                                                15:00-17:15
+                                                                                                                17:45-20:00
+
+
+
+
+Septiembre
+                      16/09/26   Miércoles Gestión y Distribución de Contenido Multimedia                 X     15:00-17:15
+                      16/09/26   Miércoles Métodos de Producción de Software                              X     17:45-20:00
+                      21/09/26   Lunes      Administración de Recursos y Automatización de Operaciones    X     15:00-17:15
+                      21/09/26   Lunes      Centros de Datos y Virtualización                             X     17:45-20:00
+
+
+              2       22/09/26
+                      22/09/26
+                                 Martes
+                                 Martes
+                                            Programación del Lado del Cliente y Visualización
+                                            Programación del Lado del Servidor
+                                                                                                          X
+                                                                                                          X
+                                                                                                                15:00-17:15
+                                                                                                                17:45-20:00
+                      23/09/26   Miércoles Gestión y Distribución de Contenido Multimedia                 X     15:00-17:15
+                      23/09/26   Miércoles Métodos de Producción de Software                              X     17:45-20:00
+                      28/09/26   Lunes      Administración de Recursos y Automatización de Operaciones    X     15:00-17:15
+                      28/09/26   Lunes      Centros de Datos y Virtualización                             X     17:45-20:00
+
+
+              3       29/09/26
+                      29/09/26
+                                 Martes
+                                 Martes
+                                            Programación del Lado del Cliente y Visualización
+                                            Programación del Lado del Servidor
+                                                                                                          X
+                                                                                                          X
+                                                                                                                15:00-17:15
+                                                                                                                17:45-20:00
+                      30/09/26   Miércoles Gestión y Distribución de Contenido Multimedia                 X     15:00-17:15
+                      30/09/26   Miércoles Métodos de Producción de Software                              X     17:45-20:00
+                      05/10/26   Lunes      Administración de Recursos y Automatización de Operaciones    X     15:00-17:15
+                      05/10/26   Lunes      Centros de Datos y Virtualización                             X     17:45-20:00
+                      06/10/26   Martes     Programación del Lado del Cliente y Visualización             X     15:00-17:15
+
+
+              4       06/10/26
+                      07/10/26
+                                 Martes     Programación del Lado del Servidor
+                                 Miércoles Gestión y Distribución de Contenido Multimedia
+                                                                                                          X
+                                                                                                          X
+                                                                                                                17:45-20:00
+                                                                                                                15:00-17:15
+                      07/10/26   Miércoles Métodos de Producción de Software                              X     17:45-20:00
+                      08/10/26   Jueves     Centros de Datos y Virtualización                             X     15:00-17:15
+                      08/10/26   Jueves     Administración de Recursos y Automatización de Operaciones    X     17:45-20:00
+                      13/10/26   Martes     Programación del Lado del Cliente y Visualización             X     15:00-17:15
+                      13/10/26   Martes     Programación del Lado del Servidor                            X     17:45-20:00
+
+
+              5       14/10/26   Miércoles Gestión y Distribución de Contenido Multimedia                 X     15:00-17:15
+
+
+
+
+Octubre
+                      14/10/26   Miércoles Métodos de Producción de Software                              X     17:45-20:00
+                      15/10/26   Jueves     Programación del Lado del Servidor                            L     15:00-17:15
+                      15/10/26   Jueves     Programación del Lado del Cliente y Visualización             L     17:45-20:00
+                      19/10/26   Lunes      Administración de Recursos y Automatización de Operaciones    L     15:00-17:15
+                      19/10/26   Lunes      Centros de Datos y Virtualización                             L     17:45-20:00
+                      20/10/26   Martes     Programación del Lado del Cliente y Visualización             L     15:00-17:15
+
+
+              6       20/10/26
+                      21/10/26
+                                 Martes     Programación del Lado del Servidor
+                                 Miércoles Gestión y Distribución de Contenido Multimedia
+                                                                                                          L
+                                                                                                          L
+                                                                                                                17:45-20:00
+                                                                                                                15:00-17:15
+                      21/10/26   Miércoles Métodos de Producción de Software                              L     17:45-20:00
+                      22/10/26   Jueves     Centros de Datos y Virtualización                             L     15:00-17:15
+                      22/10/26   Jueves     Administración de Recursos y Automatización de Operaciones    L     17:45-20:00
+                      26/10/26   Lunes      Administración de Recursos y Automatización de Operaciones    X     15:00-17:15
+                      26/09/26   Lunes      Centros de Datos y Virtualización                             X     17:45-20:00
+                      27/10/26   Martes     Programación del Lado del Cliente y Visualización             X     15:00-17:15
+
+
+              7       27/10/26
+                      28/10/26
+                                 Martes     Programación del Lado del Servidor
+                                 Miércoles Gestión y Distribución de Contenido Multimedia
+                                                                                                          X
+                                                                                                          L
+                                                                                                                17:45-20:00
+                                                                                                                15:00-17:15
+                      28/10/26   Miércoles Métodos de Producción de Software                              L     17:45-20:00
+            7
+                 29/10/26   Jueves     Métodos de Producción de Software                            X   15:00-17:15
+                 29/10/26   Jueves     Gestión y Distribución de Contenido Multimedia               X   17:45-20:00
+                 02/11/26   Lunes      Administración de Recursos y Automatización de Operaciones   X   15:00-17:15
+                 02/11/26   Lunes      Centros de Datos y Virtualización                            X   17:45-20:00
+
+
+
+            8
+                 03/11/26   Martes     Programación del Lado del Cliente y Visualización            X   15:00-17:15
+                 03/11/26   Martes     Programación del Lado del Servidor                           X   17:45-20:00
+                 04/11/26   Miércoles Gestión y Distribución de Contenido Multimedia                X   15:00-17:15
+                 04/11/26   Miércoles Métodos de Producción de Software                             X   17:45-20:00
+                 05/11/26   Jueves     Seguridad                                                    X   15:00-17:15
+                 09/11/26   Lunes      Administración de Recursos y Automatización de Operaciones   X   15:00-17:15
+                 09/11/26   Lunes      Centros de Datos y Virtualización                            X   15:00-17:15
+
+
+
+            9
+                 10/11/26   Martes     Programación del Lado del Cliente y Visualización            X   17:45-20:00
+
+
+
+
+Noviembre
+                 10/11/26   Martes     Programación del Lado del Servidor                           X   17:45-20:00
+                 11/11/26   Miércoles Gestión y Distribución de Contenido Multimedia                X   15:00-17:15
+                 11/11/26   Miércoles Métodos de Producción de Software                             X   17:45-20:00
+                 12/11/26   Jueves     Seguridad                                                    X   15:00-17:15
+                 16/11/26   Lunes      Administración de Recursos y Automatización de Operaciones   X   15:00-17:15
+                 16/11/26   Lunes      Centros de Datos y Virtualización                            X   17:45-20:00
+
+
+
+            10
+                 17/11/26   Martes     Programación del Lado del Cliente y Visualización            X   15:00-17:15
+                 17/11/26   Martes     Programación del Lado del Servidor                           X   17:45-20:00
+                 18/11/26   Miércoles Gestión y Distribución de Contenido Multimedia                X   15:00-17:15
+                 18/11/26   Miércoles Métodos de Producción de Software                             X   17:45-20:00
+                 19/11/26   Jueves     Seguridad                                                    X   15:00-17:15
+                 23/11/26   Lunes      Administración de Recursos y Automatización de Operaciones   X   15:00-17:15
+                 23/11/26   Lunes      Centros de Datos y Virtualización                            X   17:45-20:00
+
+
+
+            11
+                 24/11/26   Martes     Programación del Lado del Cliente y Visualización            X   15:00-17:15
+                 24/11/26   Martes     Programación del Lado del Servidor                           X   17:45-20:00
+                 25/11/26   Miércoles Gestión y Distribución de Contenido Multimedia                X   15:00-17:15
+                 25/11/26   Miércoles Métodos de Producción de Software                             X   17:45-20:00
+                 26/11/26   Jueves     Seguridad                                                    X   15:00-17:15
+                 30/11/26   Lunes      Administración de Recursos y Automatización de Operaciones   X   15:00-17:15
+                 30/11/26   Lunes      Centros de Datos y Virtualización                            X   17:45-20:00
+
+
+
+            12
+                 01/12/26   Martes     Programación del Lado del Cliente y Visualización            X   15:00-17:15
+                 01/12/26   Martes     Programación del Lado del Servidor                           X   17:45-20:00
+                 02/12/26   Miércoles Gestión y Distribución de Contenido Multimedia                X   15:00-17:15
+                 02/12/26   Miércoles Métodos de Producción de Software                             X   17:45-20:00
+                 03/12/26   Jueves     Seguridad                                                    X   15:00-17:15
+
+
+
+
+Diciembre
+            13
+                 09/12/26   Miércoles Gestión y Distribución de Contenido Multimedia                L   15:00-17:15
+                 09/12/26   Miércoles Métodos de Producción de Software                             L   17:45-20:00
+                 10/12/26   Jueves     Seguridad                                                    L   15:00-17:15
+                 14/12/26   Lunes      Administración de Recursos y Automatización de Operaciones   L   15:00-17:15
+                 14/12/26   Lunes      Centros de Datos y Virtualización                            L   17:45-20:00
+
+
+
+            14
+                 15/12/26   Martes     Programación del Lado del Cliente y Visualización            L   15:00-17:15
+                 15/12/26   Martes     Programación del Lado del Servidor                           L   17:45-20:00
+                 16/12/26   Miércoles Gestión y Distribución de Contenido Multimedia                L   15:00-17:15
+                 16/12/26   Miércoles Métodos de Producción de Software                             L   17:45-20:00
+                 17/12/26   Jueves     Seguridad                                                    L   15:00-17:15
+                 21/12/26   Lunes      Administración de Recursos y Automatización de Operaciones   L   15:00-17:15
+
+
+            15   21/12/26
+                 22/12/26
+                            Lunes
+                            Martes
+                                       Centros de Datos y Virtualización
+                                       Programación del Lado del Cliente y Visualización
+                                                                                                    L
+                                                                                                    L
+                                                                                                        17:45-20:00
+                                                                                                        15:00-17:15
+                 22/12/26   Martes     Programación del Lado del Servidor                           L   17:45-20:00
+ Máster Universitario en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles
+                                      Calendario curso 2026-2027
+                             Segundo cuatrimestre (Aula 2.1.5, ETSE-UV)
+
+  Mes     Semana Fecha        Día                               Asignatura                        Tipo   Horario
+                 01/02/27 Lunes       Persistencia Relacional y no Relacional de Datos             X     15:00-17:15
+                 01/02/27 Lunes       Computación en la Nube                                       X     17:45-20:00
+                 02/02/27 Martes      Dispositivos Móviles y Realidad Aumentada                    X     15:00-17:15
+
+
+           1     02/02/27 Martes
+                 03/02/27 Miércoles
+                                      Análisis de Datos Web y Sociales
+                                      Desarrollo Basado en Componentes Distribuidos y Servicios
+                                                                                                   X
+                                                                                                   X
+                                                                                                         17:45-20:00
+                                                                                                         15:00-17:15
+                 03/02/27 Miércoles   Persistencia Relacional y no Relacional de Datos             X     17:45-20:00
+                 04/02/27 Jueves      Desarrollo Basado en Componentes Distribuidos y Servicios    X     15:00-17:15
+                 04/02/27 Jueves      Dispositivos Móviles y Realidad Aumentada                    X     17:45-20:00
+                 08/02/27 Lunes       Persistencia Relacional y no Relacional de Datos             X     15:00-17:15
+                 08/02/27 Lunes       Computación en la Nube                                       X     17:45-20:00
+                 09/02/27 Martes      Dispositivos Móviles y Realidad Aumentada                    X     15:00-17:15
+
+
+           2
+Febrero
+                 09/02/27 Martes      Análisis de Datos Web y Sociales                             X     17:45-20:00
+                 10/02/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios    X     15:00-17:15
+                 10/02/27 Miércoles   Persistencia Relacional y no Relacional de Datos             X     17:45-20:00
+                 11/02/27 Jueves      Computación en la Nube                                       X     15:00-17:15
+                 11/02/27 Jueves      Análisis de Datos Web y Sociales                             X     17:45-20:00
+                 15/02/27 Lunes       Persistencia Relacional y no Relacional de Datos             X     15:00-17:15
+                 15/02/27 Lunes       Computación en la Nube                                       X     17:45-20:00
+
+
+           3     16/02/27 Martes
+                 16/02/27 Martes
+                                      Dispositivos Móviles y Realidad Aumentada
+                                      Análisis de Datos Web y Sociales
+                                                                                                   X
+                                                                                                   X
+                                                                                                         15:00-17:15
+                                                                                                         17:45-20:00
+                 17/02/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios    X     15:00-17:15
+                 17/02/27 Miércoles   Computación en la Nube                                       X     17:45-20:00
+                 22/02/27 Lunes       Persistencia Relacional y no Relacional de Datos             L     15:00-17:15
+                 22/02/27 Lunes       Computación en la Nube                                       L     17:45-20:00
+
+
+
+           4
+                 23/02/27 Martes      Dispositivos Móviles y Realidad Aumentada                    X     15:00-17:15
+                 23/02/27 Martes      Análisis de Datos Web y Sociales                             X     17:45-20:00
+                 24/02/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios    X     15:00-17:15
+                 24/02/27 Miércoles   Seminarios                                                   X     17:45-20:00
+                 25/02/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios    X     15:00-17:15
+                 01/03/27 Lunes       Persistencia Relacional y no Relacional de Datos             L     15:00-17:15
+                 01/03/27 Lunes       Computación en la Nube                                       L     17:45-20:00
+
+
+           5     02/03/27 Martes
+                 02/03/27 Martes
+                                      Dispositivos Móviles y Realidad Aumentada
+                                      Análisis de Datos Web y Sociales
+                                                                                                   L
+                                                                                                   L
+                                                                                                         15:00-17:15
+                                                                                                         17:45-20:00
+                 03/03/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios    L     15:00-17:15
+                 03/03/27 Miércoles   Seminarios                                                   X     17:45-20:00
+
+
+
+
+Marzo
+                 08/03/27 Lunes       Persistencia Relacional y no Relacional de Datos             X     15:00-17:15
+                 08/03/27 Lunes       Computación en la Nube                                       X     17:45-20:00
+
+
+           6     09/03/27 Martes
+                 09/03/27 Martes
+                                      Dispositivos Móviles y Realidad Aumentada
+                                      Análisis de Datos Web y Sociales
+                                                                                                   L
+                                                                                                   L
+                                                                                                         15:00-17:15
+                                                                                                         17:45-20:00
+                 10/03/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios    L     15:00-17:15
+                 10/03/27 Miércoles   Seminarios                                                   X     17:45-20:00
+                 22/03/27 Lunes       Persistencia Relacional y no Relacional de Datos             X     15:00-17:15
+                 22/03/27 Lunes       Computación en la Nube                                       X     17:45-20:00
+
+
+           7     23/03/27 Martes
+                 23/03/27 Martes
+                                      Dispositivos Móviles y Realidad Aumentada
+                                      Análisis de Datos Web y Sociales
+                                                                                                   X
+                                                                                                   X
+                                                                                                         15:00-17:15
+                                                                                                         17:45-20:00
+        7
+             24/03/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios   X   15:00-17:15
+             24/03/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             06/04/27 Martes      Dispositivos Móviles y Realidad Aumentada                   X   15:00-17:15
+
+
+        8    06/04/27 Martes
+             07/04/27 Miércoles
+                                  Análisis de Datos Web y Sociales
+                                  Desarrollo Basado en Componentes Distribuidos y Servicios
+                                                                                              X
+                                                                                              X
+                                                                                                  17:45-20:00
+                                                                                                  15:00-17:15
+             07/04/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             12/04/27 Lunes       Persistencia Relacional y no Relacional de Datos            X   15:00-17:15
+             12/04/27 Lunes       Computación en la Nube                                      X   17:45-20:00
+
+
+        9    13/04/27 Martes
+             13/04/27 Martes
+                                  Dispositivos Móviles y Realidad Aumentada
+                                  Análisis de Datos Web y Sociales
+                                                                                              X
+                                                                                              X
+                                                                                                  15:00-17:15
+                                                                                                  17:45-20:00
+             14/04/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios   X   15:00-17:15
+
+
+
+
+Abril
+             14/04/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             19/04/27 Lunes       Persistencia Relacional y no Relacional de Datos            X   15:00-17:15
+             19/04/27 Lunes       Computación en la Nube                                      X   17:45-20:00
+
+
+        10   20/04/27 Martes
+             20/04/27 Martes
+                                  Dispositivos Móviles y Realidad Aumentada
+                                  Análisis de Datos Web y Sociales
+                                                                                              X
+                                                                                              X
+                                                                                                  15:00-17:15
+                                                                                                  17:45-20:00
+             21/04/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios   X   15:00-17:15
+             21/04/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             26/04/27 Lunes       Persistencia Relacional y no Relacional de Datos            X   15:00-17:15
+             26/04/27 Lunes       Computación en la Nube                                      X   17:45-20:00
+
+
+        11   27/04/27 Martes
+             27/04/27 Martes
+                                  Dispositivos Móviles y Realidad Aumentada
+                                  Análisis de Datos Web y Sociales
+                                                                                              X
+                                                                                              X
+                                                                                                  15:00-17:15
+                                                                                                  17:45-20:00
+             28/04/27 Miércoles   Seminarios                                                  X   15:00-17:15
+             28/04/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             03/05/27 Lunes       Persistencia Relacional y no Relacional de Datos            X   15:00-17:15
+             03/05/27 Lunes       Computación en la Nube                                      X   17:45-20:00
+
+
+        12   04/05/27 Martes
+             04/05/27 Martes
+                                  Dispositivos Móviles y Realidad Aumentada
+                                  Análisis de Datos Web y Sociales
+                                                                                              X
+                                                                                              X
+                                                                                                  15:00-17:15
+                                                                                                  17:45-20:00
+             05/05/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios   X   15:00-17:15
+             05/05/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             10/05/27 Lunes       Persistencia Relacional y no Relacional de Datos            L   15:00-17:15
+
+
+
+
+Mayo
+             10/05/27 Lunes       Computación en la Nube                                      L   17:45-20:00
+
+
+        13   11/05/27 Martes
+             11/05/27 Martes
+                                  Dispositivos Móviles y Realidad Aumentada
+                                  Análisis de Datos Web y Sociales
+                                                                                              L
+                                                                                              L
+                                                                                                  15:00-17:15
+                                                                                                  17:45-20:00
+             12/05/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios   L   15:00-17:15
+             12/05/27 Miércoles   Seminarios                                                  X   17:45-20:00
+             17/05/27 Lunes       Persistencia Relacional y no Relacional de Datos            L   15:00-17:15
+             17/05/27 Lunes       Computación en la Nube                                      L   17:45-20:00
+
+
+        14   18/05/27 Martes
+             18/05/27 Martes
+                                  Dispositivos Móviles y Realidad Aumentada
+                                  Análisis de Datos Web y Sociales
+                                                                                              L
+                                                                                              L
+                                                                                                  15:00-17:15
+                                                                                                  17:45-20:00
+             19/05/27 Miércoles   Desarrollo Basado en Componentes Distribuidos y Servicios   L   15:00-17:15
+             19/05/27 Miércoles   Seminarios                                                  X   17:45-20:00
+

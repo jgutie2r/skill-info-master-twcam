@@ -1,0 +1,58 @@
+#+TITLE: Skill para obtener información sobre el máster TWCAM
+
+Skill desarrollado para OpenCode (aunque puede ser usado con otros agentes) que puede usarse para obtener información relacionada con el Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles de la Universitat de València.
+Puede proporcionar información sobre:
+ - La preinscripción
+ - Requisitos de acceso
+ - Horarios
+ - Lugar de impartición
+ - Asignaturas (resumen, contenidos, dedicación requerida, etc)
+ - Profesorado
+ - Prácticas extracurriculares
+ - TFM
+* Instalación
+Estas instrucciones son para Linux y OpenCode, si usas otra combinación tendrás que consultar la documentación.
+
+Ve al directorio:
+#+begin_src bash
+cd $HOME/.config/opencode
+#+end_src
+Si no está creado el directorio =skills= lo creas:
+#+begin_src bash
+mkdir skills
+#+end_src
+Ve al directorio y clona este repositorio:
+#+begin_src bash
+git clone https://github.com/jgutierr/skills/skill-info-twcam.git
+#+end_src
+
+Cuando vuelvas a iniciar OpenCode ya podrás usar este skill.
+* Ejemplos de prompts que usan el skill
+
+#+begin_src quote
+Quiero saber cuales son los requisitos generales de acceso al máster TWCAM.
+#+end_src
+
+#+begin_src quote
+Vivo en Colombia, ¿cuál es el coste de la matrícula en el máster TWCAM?
+#+end_src
+
+#+begin_src quote
+Dime en qué idioma se imparte el máster TWCAM
+#+end_src
+
+#+begin_src quote
+Dime qué fases de preinscripción, los requisitos y las fechas claves para el máster TWCAM.
+#+end_src
+
+#+begin_src quote
+Dime qué contenidos se imparten en la asignatura Computación en la Nube del máster TWCAM.
+#+end_src
+
+#+begin_src quote
+Dame el resumen de la asignatura Distribución de contenido multimedia del máster TWCAM.
+#+end_src
+
+#+begin_src quote
+Dime cuál es el procedimiento para realizar la solicitud de defensa y evaluación del TFM en el máster TWCAM.
+#+end_src

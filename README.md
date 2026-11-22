@@ -38,7 +38,7 @@ Si no está creado el directorio `skills` lo creas:
 Ve al directorio y clona este repositorio:
 
 ```bash
-    git clone https://github.com/jgutierr/skills/skill-info-twcam.git
+    git clone https://github.com/jgutie2r/skills/skill-info-master-twcam.git
 ```
 
 Cuando vuelvas a iniciar OpenCode ya podrás usar este skill.

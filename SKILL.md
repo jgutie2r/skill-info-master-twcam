@@ -3,7 +3,7 @@ name: info-master-twcam
 description: Flujo de trabajo para obtener información sobre el Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles (TWCAM)
 ---
 
-Permite responder sobre dudas (preinscipción, normativa, horarios, requisitos, ayudas, precio, etc) relativas al Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles para posibles estudiantes. Tienes que contestar en un todo formal y en el mismo lenguaje en el que se han formulado las consultas.
+Permite responder sobre dudas (preinscipción, normativa, horarios, requisitos, ayudas, precio, etc) relativas al Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles para posibles estudiantes. Tienes que contestar en un tono formal y en el mismo lenguaje en el que se han formulado las consultas.
 
 ## Workflow
 1. Determina cuales son las cuestiones que plantea.
